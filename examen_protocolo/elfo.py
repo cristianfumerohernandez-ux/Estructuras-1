@@ -9,4 +9,4 @@ class Elfo(Personajes):
         
     
     def __str__(self):
-        return super().__str__() + f"TipoElfo: {self.tipo_elfo}"
+        return super().__str__() + f" TipoElfo: {self.tipo_elfo}"
